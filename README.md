@@ -21,6 +21,7 @@ This repository focuses on concrete hand-object manipulation scenarios: reconstr
 
 ## News & Updates
 
+- [2026.12] Added a [Robot-Use Agents reading list](./RUA/README.md) covering dexterous policy development, demonstration generation, robot interfaces, and evaluation.
 - [2026.10] Added sixteen recent resources spanning physics-based retargeting, human-video pipelines, portable demonstration collection, generalist dexterous policies, visual-tactile data, and manipulation benchmarks.
 - [2026.09] Added twenty recent resources spanning human-to-robot pipelines, force-aware retargeting, teleoperation, dexterous policy learning, HOI reconstruction, grasp synthesis, hardware, datasets, and benchmarks.
 - [2026.08] Expanded the July 2026 collection across retargeting, tactile manipulation, learning, hardware, and benchmarks, added verified official links, and pruned older peripheral entries.
@@ -78,6 +79,7 @@ The intended center of gravity is **retargeting and dexterous robot-hand executi
 <li style="margin-left: 0;"><a href="#hoi-reconstruction-for-dexterous-manipulation">HOI Reconstruction for Dexterous Manipulation</a></li>
 <li style="margin-left: 0;"><a href="#tactile-dexterous-hands">Tactile Dexterous Hands</a></li>
 <li style="margin-left: 0;"><a href="#learning-and-control-for-dexterous-hands">Learning and Control for Dexterous Hands</a></li>
+<li style="margin-left: 0;"><a href="./RUA/README.md">Robot-Use Agents (RUA)</a></li>
 <li style="margin-left: 0;"><a href="#dexterous-manipulation-tasks">Dexterous Manipulation Tasks</a></li>
 <li style="margin-left: 0;"><a href="#robot-hands-and-hardware-platforms">Robot Hands and Hardware Platforms</a></li>
 <li style="margin-left: 0;"><a href="#datasets-benchmarks-and-simulators">Datasets, Benchmarks, and Simulators</a></li>
@@ -93,7 +95,7 @@ The intended center of gravity is **retargeting and dexterous robot-hand executi
 > ![GitHub](https://img.shields.io/badge/GitHub-Code-blue) Official or high-quality implementation<br>
 > ![Dataset](https://img.shields.io/badge/Dataset-Download-yellow) Dataset<br>
 > ![Benchmark](https://img.shields.io/badge/Benchmark-Evaluation-orange) Benchmark<br>
-> **Last Updated:** 2026-10-27
+> **Last Updated:** 2026-12-10
 
 ---
 
@@ -119,8 +121,10 @@ This is the primary category of the repository. It covers methods and systems th
 
 Systems that connect human videos or demonstrations to robot-executable trajectories, training data, or manipulation policies through multiple stages such as HOI recovery, retargeting, dynamics grounding, and policy learning.
 
+- **Ego2Real**, "Ego2Real: Learning Bimanual Dexterous Manipulation from Egocentric Visuo-Tactile Demonstrations". [![arXiv](https://img.shields.io/badge/arXiv-2611.32101-b31b1b.svg)](https://arxiv.org/abs/2611.32101)
 - **OmniHOI**, "OmniHOI: Dexterous Hand-Object Interaction from Monocular Human Video". [![arXiv](https://img.shields.io/badge/arXiv-2610.10855-b31b1b.svg)](https://arxiv.org/abs/2610.10855) [![Project](https://img.shields.io/badge/Project-Page-green)](https://hydrofoooil.github.io/OmniHOI/)
 - **DexForge**, "DexForge: High-Fidelity Physics-Informed Dexterous Retargeting". [![arXiv](https://img.shields.io/badge/arXiv-2610.06331-b31b1b.svg)](https://arxiv.org/abs/2610.06331) [![Project](https://img.shields.io/badge/Project-Page-green)](https://wmz1226.github.io/DexForge/) [![GitHub](https://img.shields.io/badge/GitHub-Retargeting_Code-blue)](https://github.com/wmz1226/DexForge)
+- **DexAgent**, "DexAgent: An Agentic Human2Sim2Robot Framework for Dexterous Manipulation with Self-Evolving Tool Library". [![arXiv](https://img.shields.io/badge/arXiv-2609.35318-b31b1b.svg)](https://arxiv.org/abs/2609.35318) [![Project](https://img.shields.io/badge/Project-Page-green)](https://dexagent1.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/dexagent1/DexAgent)
 - **Morphometric Imitation**, "Morphometric Imitation: From Morphology and Contact Aware Hand Retargeting to Sim-to-Real Visuomotor Policy". [![arXiv](https://img.shields.io/badge/arXiv-2609.28660-b31b1b.svg)](https://arxiv.org/abs/2609.28660) [![Project](https://img.shields.io/badge/Project-Page-green)](https://morphometricimitation.github.io/) Code forthcoming.
 - **Dex-X**, "Dex-X: Learning Visual-Tactile Dexterous Manipulation From Human Videos with Simulated Interaction". [![arXiv](https://img.shields.io/badge/arXiv-2609.07747-b31b1b.svg)](https://arxiv.org/abs/2609.07747) [![Project](https://img.shields.io/badge/Project-Page-green)](https://dexx-code.github.io/dexx-code/) [![GitHub](https://img.shields.io/badge/GitHub-Tutorial_Code-blue)](https://github.com/gcfy63821/dexx_lab)
 - **RoboTok**, "RoboTok: An Internet-Scale Data Engine for Human Demonstration Retrieval and Dexterous Manipulation Learning". [![arXiv](https://img.shields.io/badge/arXiv-2609.03199-b31b1b.svg)](https://arxiv.org/abs/2609.03199)
@@ -158,6 +162,7 @@ Systems that connect human videos or demonstrations to robot-executable trajecto
 
 ### Teleoperation and Data Collection
 
+- **EXOperation**, "EXOperation: Teaching a Dexterous Robot Hand from Within". [![arXiv](https://img.shields.io/badge/arXiv-2612.02910-b31b1b.svg)](https://arxiv.org/abs/2612.02910)
 - **DexPort**, "DexPort: A Hand-Held Skill Interface for Dexterous Hand Data Collection". [![arXiv](https://img.shields.io/badge/arXiv-2610.32969-b31b1b.svg)](https://arxiv.org/abs/2610.32969) [![Project](https://img.shields.io/badge/Project-Page-green)](https://amberxie88.github.io/dexport/)
 - **Fiber Optic Sensing Glove**, "Fiber Optic Sensing Glove for High Performance Dexterous Manipulation Capture". [![arXiv](https://img.shields.io/badge/arXiv-2608.24572-b31b1b.svg)](https://arxiv.org/abs/2608.24572)
 - **ViHaTeleop**, "ViHaTeleop: A Low-Cost, Lightweight Visual-Haptic Teleoperation System for Dexterous Manipulation Learning". [![arXiv](https://img.shields.io/badge/arXiv-2608.16572-b31b1b.svg)](https://arxiv.org/abs/2608.16572)
@@ -233,11 +238,13 @@ Tactile papers are included when the sensor, representation, or policy is connec
 
 Representative reinforcement learning, imitation learning, model-based control, perception-based control, and sim-to-real systems for dexterous robot hands.
 
+- **DexMimicAnything**, "DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations". [![arXiv](https://img.shields.io/badge/arXiv-2611.39288-b31b1b.svg)](https://arxiv.org/abs/2611.39288) [![Project](https://img.shields.io/badge/Project-Page-green)](https://dexmimicanything.github.io/)
 - **DONIC**, "DONIC: Generalist Dexterous Bimanual Tracking Control from Human Demonstrations". [![arXiv](https://img.shields.io/badge/arXiv-2610.29997-b31b1b.svg)](https://arxiv.org/abs/2610.29997) [![Project](https://img.shields.io/badge/Project-Page-green)](https://ropedia.github.io/DONIC/) [![GitHub](https://img.shields.io/badge/GitHub-BiHOI_Pipeline-blue)](https://github.com/Ropedia/DONIC) Policy code, checkpoints, and BiHOI dataset forthcoming.
 - **AdaDex**, "Learning Adaptable Dexterous Skills via Hybrid Dexterous Mimicking". [![arXiv](https://img.shields.io/badge/arXiv-2610.28628-b31b1b.svg)](https://arxiv.org/abs/2610.28628) [![Project](https://img.shields.io/badge/Project-Page-green)](https://yuxuank.com/AdaDex/) Code forthcoming.
 - **DexMimic**, "DexMimic: A Generalist Dexterous Hand-Object Tracking Policy via Value-Guided Reset Allocation". [![arXiv](https://img.shields.io/badge/arXiv-2610.19089-b31b1b.svg)](https://arxiv.org/abs/2610.19089) [![Project](https://img.shields.io/badge/Project-Page-green)](https://zhexiluo.github.io/DexMimic/)
 - **DexFLEX**, "DexFLEX: Contact-Aware Foundation Controller for Command-Guided Dexterity". [![arXiv](https://img.shields.io/badge/arXiv-2610.14372-b31b1b.svg)](https://arxiv.org/abs/2610.14372) [![Project](https://img.shields.io/badge/Project-Page-green)](https://dex-flex.github.io/)
 - **EigenDEXplore**, "EigenDEXplore: Structured Exploration for Dexterous Manipulation with Human Priors". [![arXiv](https://img.shields.io/badge/arXiv-2610.07681-b31b1b.svg)](https://arxiv.org/abs/2610.07681) [![Project](https://img.shields.io/badge/Project-Page-green)](https://eigendexplore.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/hgupt3/eigendexplore)
+- **GALATEA**, "Grounding Generated Video Plans in Simulation Towards Versatile Dexterous Controllers". [![arXiv](https://img.shields.io/badge/arXiv-2609.10050-b31b1b.svg)](https://arxiv.org/abs/2609.10050) [![Project](https://img.shields.io/badge/Project-Page-green)](https://boyuan-an.github.io/GALATEA/) [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/boyuan-an/GALATEA)
 - **DemoMimic**, "One Demonstration, Many Objects: Generalizing Manipulation via Local Contact Geometry". [![arXiv](https://img.shields.io/badge/arXiv-2609.01938-b31b1b.svg)](https://arxiv.org/abs/2609.01938)
 - ⭐️ **Motus2**, "Motus2: A Self-Evolving General World Model for Dexterous Manipulation". [![arXiv](https://img.shields.io/badge/arXiv-2608.30237-b31b1b.svg)](https://arxiv.org/abs/2608.30237)
 - **SPD**, "Pre-training Visual Dexterity in Simulation". [![arXiv](https://img.shields.io/badge/arXiv-2608.15917-b31b1b.svg)](https://arxiv.org/abs/2608.15917) [![Project](https://img.shields.io/badge/Project-Page-green)](https://spd.bot/)
@@ -271,6 +278,7 @@ Task-oriented papers and benchmarks can be listed here as a scene index even if 
 - **HUGS**, "Guiding Unified Dexterous Grasp Synthesis Across Modes and Scales via Learned Human Priors". [![arXiv](https://img.shields.io/badge/arXiv-2607.04554-b31b1b.svg)](https://arxiv.org/abs/2607.04554) [![Project](https://img.shields.io/badge/Project-Page-green)](https://hugs-dex.github.io/)
 - **DexJoCo**, "DexJoCo: A Benchmark and Toolkit for Task-Oriented Dexterous Manipulation on MuJoCo". [![arXiv](https://img.shields.io/badge/arXiv-2605.16257-b31b1b.svg)](https://arxiv.org/abs/2605.16257) [![Project](https://img.shields.io/badge/Project-Page-green)](https://dexjoco.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/brave-eai/dexjoco) [![Dataset](https://img.shields.io/badge/Dataset-HuggingFace-yellow)](https://huggingface.co/datasets/DexJoCo/DexJoCo-Datasets-LeRobot)
 - **ViserDex**, "ViserDex: Visual Sim-to-Real for Robust Dexterous In-hand Reorientation". [![arXiv](https://img.shields.io/badge/arXiv-2604.11138-b31b1b.svg)](https://arxiv.org/abs/2604.11138) [![Project](https://img.shields.io/badge/Project-Page-green)](https://rffr.leggedrobotics.com/works/viserdex/)
+- **SimToolReal**, "SimToolReal: An Object-Centric Policy for Zero-Shot Dexterous Tool Manipulation". [![arXiv](https://img.shields.io/badge/arXiv-2602.16863-b31b1b.svg)](https://arxiv.org/abs/2602.16863) [![Project](https://img.shields.io/badge/Project-Page-green)](https://simtoolreal.github.io/index.html) [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/tylerlum/simtoolreal)
 - **DexH2R**, "DexH2R: A Benchmark for Dynamic Dexterous Grasping in Human-to-Robot Handover". [![arXiv](https://img.shields.io/badge/arXiv-2506.23152-b31b1b.svg)](https://arxiv.org/abs/2506.23152) [![Project](https://img.shields.io/badge/Project-Page-green)](https://dexh2r.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/4DVLab/DexH2R)
 - **Visuomotor Diffusion for In-Hand Manipulation**, "Learning Dexterous In-Hand Manipulation with Multifingered Hands via Visuomotor Diffusion". [![arXiv](https://img.shields.io/badge/arXiv-2503.02587-b31b1b.svg)](https://arxiv.org/abs/2503.02587) [![Project](https://img.shields.io/badge/Project-Page-green)](https://dex-manip.github.io/)
 - **FunGrasp**, "FunGrasp: Functional Grasping for Diverse Dexterous Hands". [![arXiv](https://img.shields.io/badge/arXiv-2411.16755-b31b1b.svg)](https://arxiv.org/abs/2411.16755) [![Project](https://img.shields.io/badge/Project-Page-green)](https://hly-123.github.io/FunGrasp/) [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/Hly-123/Fungrasp_code)
