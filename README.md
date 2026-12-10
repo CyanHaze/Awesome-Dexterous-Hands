@@ -21,7 +21,7 @@ This repository focuses on concrete hand-object manipulation scenarios: reconstr
 
 ## News & Updates
 
-- [2026.12] Added a [Robot-Use Agents reading list](./RUA/README.md) covering dexterous policy development, demonstration generation, robot interfaces, and evaluation.
+- [2026.12] Added a [Robot-Use Agents reading list](#robot-use-agents-rua) covering dexterous policy development, demonstration generation, robot interfaces, and evaluation.
 - [2026.10] Added sixteen recent resources spanning physics-based retargeting, human-video pipelines, portable demonstration collection, generalist dexterous policies, visual-tactile data, and manipulation benchmarks.
 - [2026.09] Added twenty recent resources spanning human-to-robot pipelines, force-aware retargeting, teleoperation, dexterous policy learning, HOI reconstruction, grasp synthesis, hardware, datasets, and benchmarks.
 - [2026.08] Expanded the July 2026 collection across retargeting, tactile manipulation, learning, hardware, and benchmarks, added verified official links, and pruned older peripheral entries.
@@ -79,7 +79,7 @@ The intended center of gravity is **retargeting and dexterous robot-hand executi
 <li style="margin-left: 0;"><a href="#hoi-reconstruction-for-dexterous-manipulation">HOI Reconstruction for Dexterous Manipulation</a></li>
 <li style="margin-left: 0;"><a href="#tactile-dexterous-hands">Tactile Dexterous Hands</a></li>
 <li style="margin-left: 0;"><a href="#learning-and-control-for-dexterous-hands">Learning and Control for Dexterous Hands</a></li>
-<li style="margin-left: 0;"><a href="./RUA/README.md">Robot-Use Agents (RUA)</a></li>
+<li style="margin-left: 0;"><a href="#robot-use-agents-rua">Robot-Use Agents (RUA)</a></li>
 <li style="margin-left: 0;"><a href="#dexterous-manipulation-tasks">Dexterous Manipulation Tasks</a></li>
 <li style="margin-left: 0;"><a href="#robot-hands-and-hardware-platforms">Robot Hands and Hardware Platforms</a></li>
 <li style="margin-left: 0;"><a href="#datasets-benchmarks-and-simulators">Datasets, Benchmarks, and Simulators</a></li>
@@ -267,6 +267,24 @@ Representative reinforcement learning, imitation learning, model-based control, 
 - ⭐️ **OpenAI Dactyl**, "Solving Rubik's Cube with a Robot Hand". [![arXiv](https://img.shields.io/badge/arXiv-1910.07113-b31b1b.svg)](https://arxiv.org/abs/1910.07113) [![Project](https://img.shields.io/badge/Project-Page-green)](https://openai.com/index/solving-rubiks-cube/)
 - **PDDM**, "Deep Dynamics Models for Learning Dexterous Manipulation". [![arXiv](https://img.shields.io/badge/arXiv-1909.11652-b31b1b.svg)](https://arxiv.org/abs/1909.11652) [![Project](https://img.shields.io/badge/Project-Page-green)](https://sites.google.com/view/pddm/)
 - ⭐️ **DAPG**, "Learning Complex Dexterous Manipulation with Deep Reinforcement Learning and Demonstrations". [![arXiv](https://img.shields.io/badge/arXiv-1709.10087-b31b1b.svg)](https://arxiv.org/abs/1709.10087) [![Project](https://img.shields.io/badge/Project-Page-green)](https://sites.google.com/view/deeprl-dexterous-manipulation) [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/aravindr93/hand_dapg)
+
+## Robot-Use Agents (RUA)
+
+A robot-use agent can write and run programs that read robot observations and invoke motion or sensing tools. For dexterous hands, the agent can also develop a policy ahead of deployment or use a simulator to generate demonstrations for training.
+
+### Dexterous hands
+
+- ⭐️ **PyRUA-Dex** (November 2026) develops a program for each bimanual task through exploration and refinement. The finished program runs at control time without a language-model call. The authors evaluate it in Bench2Dex and DexJoCo simulation and demonstrate piano playing and brush calligraphy on two physical 22-DoF Sharpa Wave SE hands. [Paper](https://arxiv.org/abs/2611.33144) · [Project and experiments](https://dagroup-pku.github.io/PyRUA-Lean/docs/papers/pyrua-dex/)
+- **DexAgent** (September 2026) uses an agent during demonstration generation. From a human video, it reconstructs the scene, generates robot-hand trajectories in simulation, and tests candidate grasps with task-specific checks such as lifting and shaking an object. Policies trained on the generated data were evaluated on eleven real-world tasks. [Paper](https://arxiv.org/abs/2609.35318) · [Project](https://dexagent1.github.io/) · [Code](https://github.com/dexagent1/DexAgent)
+
+### Robot interfaces and evaluation
+
+These references cover robot-arm interfaces and benchmarks useful for designing or evaluating an agent for a multi-finger hand.
+
+- **Fast-RUA** (December 2026) calls 3D perception tools during execution. The authors train for shorter reasoning traces and report subsecond tool calls, simulation results on LIBERO and RoboLab, and long-horizon manipulation on a physical robot. [Paper](https://arxiv.org/abs/2612.06021) · [Code](https://github.com/roboterax/Fast-RUA)
+- **OpenRUA** (October 2026) gives a coding agent terminal access to native ROS 2. The agent can inspect sensor data, write a gripper controller, and revise a motion after observing the result on a simulated or physical robot. [Paper](https://arxiv.org/abs/2610.02459) · [Project](https://openrua.sh/) · [Code](https://github.com/terminalworld/OpenRUA)
+- **PyRUA-Lean** (October 2026) lets an agent combine robot actions in short Python programs that check observations and retry locally. The paper compares this interface with individual tool calls across 700 simulated task instances using the same planner and robot primitives. [Paper](https://arxiv.org/abs/2610.01939) · [Code](https://github.com/DAGroup-PKU/PyRUA-Lean)
+- **CaP-X** (March 2026) provides CaP-Gym for executing agent-written perception and control programs, and CaP-Bench for varying the primitives and feedback available to the agent. This lets researchers measure how much task success depends on skills supplied by the interface. The project also provides a real-world Franka Panda setup. [Paper](https://arxiv.org/abs/2603.22435) · [Project](https://capgym.github.io/) · [Code](https://github.com/capgym/cap-x)
 
 ## Dexterous Manipulation Tasks
 
