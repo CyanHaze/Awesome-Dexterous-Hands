@@ -119,6 +119,7 @@ A robot-use agent can write and run programs that read robot observations and in
 
 ### Dexterous Hands
 
+- **WEDex**, "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?". [![arXiv](https://img.shields.io/badge/arXiv-2612.40532-b31b1b.svg)](https://arxiv.org/abs/2612.40532) [![Project](https://img.shields.io/badge/Project-Page-green)](https://worldengine.ai/wedex/) [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/worldEngineDev/WEDex-Harness)
 - ⭐️ **PyRUA-Dex**, "PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents". [![arXiv](https://img.shields.io/badge/arXiv-2611.33144-b31b1b.svg)](https://arxiv.org/abs/2611.33144) [![Project](https://img.shields.io/badge/Project-Page-green)](https://dagroup-pku.github.io/PyRUA-Lean/docs/papers/pyrua-dex/)
 - **DexAgent**, "DexAgent: An Agentic Human2Sim2Robot Framework for Dexterous Manipulation with Self-Evolving Tool Library". [![arXiv](https://img.shields.io/badge/arXiv-2609.35318-b31b1b.svg)](https://arxiv.org/abs/2609.35318) [![Project](https://img.shields.io/badge/Project-Page-green)](https://dexagent1.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/dexagent1/DexAgent)
 
