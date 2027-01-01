@@ -397,6 +397,7 @@ Reusable codebases, simulators, robot assets, and implementation references for 
 - **Dex URDF**, a collection of URDF models for dexterous hands and objects. [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/dexsuite/dex-urdf)
 - **robot_descriptions.py**, Python loaders for open-source robot descriptions across robotics frameworks. [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/robot-descriptions/robot_descriptions.py)
 - **LEAP Hand API**, the official API for controlling LEAP Hand. [![GitHub](https://img.shields.io/badge/GitHub-Code-blue)](https://github.com/leap-hand/LEAP_Hand_API)
+- **BotsTest AI Lab**, browser-based MuJoCo WASM 3D robotics simulation lab featuring Shadow Hand E3M5, LEAP Hand, Allegro Hand, and 70+ official Menagerie models with interactive dexterous tasks. [[Website](https://ai.botstest.com/)]
 
 ### Tactile and Sensing Toolkits
 
